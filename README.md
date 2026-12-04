@@ -8,3 +8,4 @@ Hands-on network labs and notes.
 - Later: GNS3 and Python automation (Netmiko)
 
 Status: just getting started.
+- First local note
